@@ -1,5 +1,6 @@
 import { useState, useEffect, useCallback, useRef, useMemo } from 'react'
 import Head from 'next/head'
+import Link from 'next/link'
 import { siteConfig } from '@/config/site'
 
 export default function AdminPage() {
@@ -247,12 +248,17 @@ function GuestList({ onLogout }) {
             </div>
           )}
         </div>
-        <button
-          onClick={onLogout}
-          className="text-sm text-gray-500 hover:text-gray-700 shrink-0"
-        >
-          Log out
-        </button>
+        <div className="flex gap-4 shrink-0">
+          <Link href="/admin/comics" className="text-sm text-gray-500 hover:text-gray-700">
+            Comic bookings
+          </Link>
+          <button
+            onClick={onLogout}
+            className="text-sm text-gray-500 hover:text-gray-700"
+          >
+            Log out
+          </button>
+        </div>
       </div>
 
       {error && <p className="text-red-500 mb-4">{error}</p>}

@@ -33,7 +33,7 @@ export const siteConfig = {
   get nextUpcomingShowDate() { return this.nextUpcomingShowDateISO ? formatDisplayDate(this.nextUpcomingShowDateISO) : null },
 
   // Open mic date in YYYY-MM-DD format
-  nextOpenMicDateISO: "2026-12-03",
+  nextOpenMicDateISO: "2027-01-28",
   get nextOpenMicDate() { return formatDisplayDate(this.nextOpenMicDateISO) },
 
   // No tickets available mode (when showcaseTicketsAvailable is false)
